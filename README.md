@@ -1,5 +1,3 @@
-- Jason Brown
-
 - [superbunker.com](https://superbunker.com)
 
 <!---
