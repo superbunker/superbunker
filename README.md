@@ -1,6 +1,6 @@
-- 👋 Hi, I’m Jason Brown
+- Jason Brown
 
-- [jb.superbunker.com](https://jb.superbunker.com)
+- [superbunker.com](https://superbunker.com)
 
 <!---
 superbunker/superbunker is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
